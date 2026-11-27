@@ -1,0 +1,9 @@
+2014/
+Folsom_sky_images_2014*/
+*.tar.bz2
+*.csv
+*.htm
+*.docx
+10.0*
+generate_figures.py
+__pycache__/
